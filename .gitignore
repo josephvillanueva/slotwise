@@ -34,3 +34,30 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# Added by handoff setup (from D:\Joseph\Projects\_template)
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+*token*.txt
+.claude/settings.local.json
+drafts/
+scratch/
+tmp/
+*.tmp
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
